@@ -29,7 +29,7 @@ There's a balance: don't be too wordy, but provide enough detail so someone can 
 
 New issues start with a template of sections. These sections are there for a reason... you need to fill them out. Each one contains some guidance in a blockquote on how to use it.
 
-If you ignore the sections, it will delay someone addressing your post in the best situation. In the worst situation, there's a good chance we'll tag the issue with the **[type:incomplete-issue](Repo-IssueList-Labels#type-incomplete-issue)** label and ask you to provide additional detail before someone can move forward on it.
+If you ignore the sections, it will delay someone addressing your post in the best situation. In the worst situation, there's a good chance we'll tag the issue with the **[type:incomplete-submission](Repo-IssueList-Labels#type-incomplete-issue)** label and ask you to provide additional detail before someone can move forward on it.
 
 These sections aren't there to make it hard to create issues. They are there to help you provide enough information for your issue so someone can efficiently address it.
 
@@ -48,6 +48,14 @@ These sections aren't there to make it hard to create issues. They are there to 
 
 Building off the section [Fill out all sections (and remove guidance)](#fill-out-all-sections-and-remove-guidance), please provide as much context about your issue as possible. We'll almost always ask for context when you submit an issue that's an error or bug report.
 
+Bug reports & generic issues have a section for **Environment details**... please ensure you complete this section by adding/removing what we've provided. 
+
+We're specificaly interested in the following environment details:
+
+- **OS**: *e.g. Windows 10, MacOS 10.15.x*
+- **Browser(s)**: *e.g. Chrome v79, Safari v22, FireFox v31, IE v11, Edge, Chromium Edge v79*
+- **Tooling**: *e.g. Power Apps, Power Automate, Power Virtual Agents*
+
 ## Use markdown formatting
 
 The easier it is to read your issue, the easier and quicker it is for someone to help. Richly formatted content is much easier to read when you want to apply *emphasis*, **highlights**, and other formatting.
@@ -60,7 +68,7 @@ Refer to the following GitHub help docs for details on formatting your issues:
 
 ## Use code formatting (inline & blocks)
 
-When including Power Fx code in your issue, please use GitHub's code formatting syntax. Formatted code makes it not only easier to read but helps the person looking at your issue help you quicker.
+When including code in your issue, please use GitHub's code formatting syntax. Formatted code makes it not only easier to read but helps the person looking at your issue help you quicker.
 
 There are two types of code formatting: inline code & block code. GitHub's help docs have some information on these ([Creating and Highlighting Code Blocks](https://help.github.com/en/github/writing-on-github/creating-and-highlighting-code-blocks)).
 
